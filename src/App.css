@@ -9,6 +9,7 @@
 body {
   font-family: "IBM Plex Mono", sans-serif;
   background-color: #f7f7f7;
+  color: #222;
 }
 
 h1 {
@@ -42,6 +43,7 @@ h1 {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 16px;
+  padding: 0 32px 32px 32px;
 }
 
 .skill {
